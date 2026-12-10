@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z | م. علي الزريقي</title>
+<meta name="claude:search" content="صفحة موقع شخصي ثنائية اللغة (عربي وإنجليزي) باسم Z لصانع محتوى ومطوّر مواقع وتطبيقات، موجّهة لرواد الأعمال. فيها واجهة كبيرة بلون فحمي داكن وسيان لامع بخلفية مخططات ورسمة حرف Z تربط منشور سوشيال بنافذة موقع، وأقسام عني والخدمات وخطوات العمل ودعوة لحجز مكالمة. تشبه صفحة هبوط أو بورتفوليو لمستقل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: واثق، مباشر، عصري، كأنه صانع محتوى يحكي مع رائد أعمال.
+   IDEA: حرف Z كطريق: فوق منشور سوشيال، تحت نافذة منتج، والقطر هو رحلة المتابع ليصير عميل.
+   PICTURE: Z كبيرة مبنية من بطاقة منشور + شريط قطري + نافذة متصفح، ونقاط تنزل عليها.
+   COLOUR and TYPE: أزرق كوبالت مسيطر، أبيض/حبر كحلي داكن مساند، مرجاني حاد للفعل. Rubik للعناوين، Rubik للنص.
+   LAYOUT: واجهة كوبالت كاملة العرض، أقسام بيضاء، خطوات أفقية، شريط CTA كوبالت، فوتر. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0a0f16);--ink:light-dark(#06141a,#e8eef5);--mute:light-dark(#4a5a6e,#a9b8cb);
+  --soft:light-dark(#f1f5f9,#0f1722);--line:light-dark(#dbe3ed,#243247);
+  --co:#2a3b55;--co-d:#1e2c42;--co-n:light-dark(#2a3b55,#22d3ee);--coral:#22d3ee;--coral-d:#0e9db3;--white:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Rubik,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,sans-serif;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 17px Rubik,sans-serif;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn.hot{background:var(--coral);color:#06141a;box-shadow:0 8px 0 var(--coral-d)}
+.btn.hot:hover{background:#5fe3f5}
+.btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--co);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{font:800 34px/1 Rubik,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#fff;color:var(--co);font-style:normal;font-size:28px;box-shadow:0 4px 0 var(--coral)}
+.logo span{font:500 15px Rubik,sans-serif;opacity:.85}
+.links{display:flex;gap:22px;margin-inline-start:auto}
+.links a{text-decoration:none;font-weight:500;opacity:.9;padding:10px 0}
+.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.lang{min-height:44px;min-width:52px;padding:0 14px;border-radius:999px;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:700 15px Rubik,sans-serif;cursor:pointer}
+.lang:hover{background:rgba(255,255,255,.12)}.lang:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px;box-shadow:0 4px 0 var(--coral-d)}
+
+/* hero */
+.hero{background:var(--co);color:#fff;padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(56px,7vw,96px);position:relative;overflow:hidden}
+.hero,.final{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.12),transparent 60%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;position:relative}
+.tag{display:inline-block;background:rgba(255,255,255,.14);border-radius:999px;padding:6px 16px;font-size:15px;margin-bottom:22px}
+.hero h1{font-size:clamp(36px,5.4vw,64px);font-weight:800;line-height:1.2}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--coral) 62%,var(--coral) 92%,transparent 92%);padding-inline:4px}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);opacity:.92;max-width:34em;margin-top:22px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.art{width:100%;max-width:560px;justify-self:center;aspect-ratio:1}
+.art svg{width:100%;height:100%;display:block;overflow:visible}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.about .big{font:800 clamp(120px,18vw,240px)/.85 Rubik,sans-serif;color:var(--co-n);position:relative;display:inline-block}
+.about .big::after{content:"";position:absolute;inset:auto 0 -14px 0;height:14px;background:var(--coral);border-radius:7px}
+.about .who{margin-top:38px;font-weight:600;font-size:19px}
+.about .who small{display:block;color:var(--mute);font-weight:400;font-size:16px}
+.about .txt p{font-size:clamp(17px,1.5vw,19px);color:var(--ink)}
+.about .txt p+p{margin-top:18px}
+.about .txt h2{margin-bottom:24px}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:15px;font-weight:500}
+
+/* services */
+.services{background:var(--soft)}
+.head{max-width:40em;margin-bottom:44px}
+.head p{color:var(--mute);margin-top:14px;font-size:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:30px 28px 32px;display:flex;flex-direction:column;gap:14px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(34,211,238,.45)}
+.card p{color:var(--mute)}
+.ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--co);margin-bottom:6px}
+.ico svg{width:34px;height:34px}
+.card.star{background:var(--co);color:#fff;border-color:var(--co)}
+.card.star p{color:rgba(255,255,255,.88)}
+.card.star .ico{background:var(--coral)}.card.star .ico svg{stroke:#06141a}
+
+/* steps */
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;position:relative}
+.steps ol::before{content:"";position:absolute;top:31px;inset-inline:8% 8%;height:4px;background:repeating-linear-gradient(to left,var(--co-n) 0 14px,transparent 14px 24px);opacity:.35}
+.steps li{position:relative}
+.num{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--co);color:#fff;font:800 28px Rubik,sans-serif;box-shadow:0 0 0 8px var(--bg);position:relative;margin-bottom:20px}
+.steps li:last-child .num{background:var(--coral);color:#06141a}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--mute)}
+
+/* final cta */
+.final{background-color:var(--co);color:#fff;text-align:center;position:relative;overflow:hidden}
+.final .zbg{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);font:800 min(70vw,620px)/1 Rubik,sans-serif;color:rgba(255,255,255,.06);pointer-events:none;user-select:none}
+.final .wrap{position:relative;max-width:760px}
+.final h2{font-size:clamp(32px,5vw,56px)}
+.final p{font-size:19px;opacity:.9;margin-top:16px}
+.final .cta-row{justify-content:center}
+.note{font-size:13px;opacity:.7;margin-top:22px}
+
+footer{background:#05080d;color:#c3cfdd;padding:34px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+footer .logo{color:#fff}
+footer .soc{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer .soc a{text-decoration:none;padding:8px 0}
+footer .soc a:hover{color:#fff;text-decoration:underline}
+footer small{font-size:14px;opacity:.75}
+
+
+.col{display:flex;flex-direction:column;gap:22px}.col .card{flex:1}
+.col-btn{align-self:center}
+@media(min-width:961px){.col:last-child .card{margin-bottom:74px}}
+/* hover zoom: interactive elements only */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .links a,.soc a,.logo,.lang,.btn,.final .note a{transition:transform .2s ease;transform-origin:center}
+  .links a,.soc a,.final .note a{display:inline-block}
+  .links a:hover,.soc a:hover,.final .note a:hover{transform:scale(1.15)}
+  .logo:hover,.lang:hover,.btn:hover{transform:scale(1.08)}
+  .btn:hover{transform:translateY(-2px) scale(1.08)}
+}
+@media(max-width:960px){
+  .links{display:none}
+  .lang{margin-inline-start:auto}
+  .hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}
+  .art{max-width:440px;order:2}
+  .grid3{grid-template-columns:minmax(0,1fr)}
+  .steps ol{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
+  .steps ol::before{display:none}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  .logo span{display:none}
+  .steps ol{grid-template-columns:minmax(0,1fr)}
+  .steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 18px}
+  .steps li .num{grid-row:span 2;margin:0}
+  .cta-row .btn{flex:1 1 100%}
+  .about .big{font-size:120px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{display:none}.btn,.card{transition:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="القائمة الرئيسية">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Z الرئيسية"><i>Z</i><span data-en="Eng. Ali Alzrighe">م. علي الزريقي</span></a>
+    <div class="links">
+      <a href="#about" data-en="About">عني</a>
+      <a href="#services" data-en="Services">خدماتي</a>
+      <a href="works.html" data-en="Work">أعمالي</a>
+      <a href="#steps" data-en="How we work">كيف نشتغل</a>
+    </div>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+    <a class="btn hot" href="#book" data-en="Book a call">احجز مكالمة</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag" data-en="Content creator · Web &amp; app developer">صانع محتوى · مطوّر مواقع وتطبيقات</span>
+      <h1 data-en="I create content… and build products that turn your followers into customers.">أصنع المحتوى… وأبني المنتجات اللي يحوّل متابعينك لعملاء.</h1>
+      <p class="lead" data-en="I&#x27;m Eng. Ali Alzrighe, a content creator and web &amp;amp; app developer. At Z, I combine a deep understanding of audiences with solid technical craft to give your business a digital presence that&#x27;s fast, clear, and sells.">أنا م. علي الزريقي، صانع محتوى ومطوّر مواقع وتطبيقات. في Z أجمع بين فهم الجمهور وإتقان التقنية، عشان أبني لمشروعك حضور رقمي سريع، واضح، ويبيع.</p>
+      <div class="cta-row">
+        <a class="btn hot" href="#book" data-en="Book a quick call">احجز مكالمة سريعة</a>
+        <a class="btn ghost" href="#services" data-en="See my services">شاهد خدماتي</a>
+      </div>
+    </div>
+
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 520 520">
+        <defs>
+          <linearGradient id="gDiag" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+            <stop offset="1" stop-color="#cfe0ee"/>
+          </linearGradient>
+          <linearGradient id="gCard" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef3f8"/>
+          </linearGradient>
+          <path id="rail" d="M410 172 L110 352"/>
+        </defs>
+
+        <!-- diagonal: shadow plane, body, light edge -->
+        <polygon points="388,176 476,176 150,372 62,372" fill="#162235" transform="translate(10,14)"/>
+        <polygon points="388,160 476,160 150,370 62,370" fill="url(#gDiag)"/>
+        <polyline points="476,160 150,370" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+
+        <!-- flowing followers -> customers -->
+        <g class="flow">
+          <circle r="9" fill="#2a3b55"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion><animate attributeName="fill" values="#2a3b55;#2a3b55;#22d3ee" dur="3.2s" repeatCount="indefinite"/></circle>
+          <circle r="9" fill="#2a3b55"><animateMotion dur="3.2s" begin="1.07s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion><animate attributeName="fill" values="#2a3b55;#2a3b55;#22d3ee" dur="3.2s" begin="1.07s" repeatCount="indefinite"/></circle>
+          <circle r="9" fill="#2a3b55"><animateMotion dur="3.2s" begin="2.13s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion><animate attributeName="fill" values="#2a3b55;#2a3b55;#22d3ee" dur="3.2s" begin="2.13s" repeatCount="indefinite"/></circle>
+        </g>
+
+        <!-- top bar: social post card -->
+        <rect x="44" y="40" width="440" height="136" rx="26" fill="#162235" transform="translate(10,14)"/>
+        <rect x="44" y="40" width="440" height="136" rx="26" fill="url(#gCard)"/>
+        <rect x="44" y="40" width="440" height="136" rx="26" fill="none" stroke="#fff" stroke-width="2"/>
+        <circle cx="440" cy="84" r="24" fill="#2a3b55"/>
+        <text x="440" y="93" text-anchor="middle" font-family="Rubik" font-weight="800" font-size="24" fill="#fff">Z</text>
+        <rect x="290" y="70" width="122" height="12" rx="6" fill="#06141a"/>
+        <rect x="320" y="92" width="92" height="9" rx="4.5" fill="#94a7bd"/>
+        <rect x="150" y="124" width="300" height="10" rx="5" fill="#c5d2e0"/>
+        <rect x="230" y="144" width="220" height="10" rx="5" fill="#c5d2e0"/>
+        <g transform="translate(78,120)">
+          <path d="M0 8 C0 -4 16 -4 16 6 C16 -4 32 -4 32 8 C32 20 16 28 16 32 C16 28 0 20 0 8Z" fill="#22d3ee"/>
+        </g>
+        <g transform="translate(76,64)" fill="#2a3b55">
+          <rect x="0" y="0" width="72" height="26" rx="13"/>
+          <text x="36" y="18" text-anchor="middle" font-family=Rubik font-weight="600" font-size="13" fill="#fff">متابعين</text>
+        </g>
+
+        <!-- bottom bar: product window -->
+        <rect x="36" y="344" width="440" height="150" rx="26" fill="#162235" transform="translate(10,14)"/>
+        <rect x="36" y="344" width="440" height="150" rx="26" fill="#06141a"/>
+        <rect x="36" y="344" width="440" height="150" rx="26" fill="none" stroke="#4a6489" stroke-width="2"/>
+        <circle cx="448" cy="370" r="6" fill="#22d3ee"/><circle cx="428" cy="370" r="6" fill="#ffffff" opacity=".5"/><circle cx="408" cy="370" r="6" fill="#ffffff" opacity=".3"/>
+        <rect x="64" y="362" width="300" height="16" rx="8" fill="#1c2736"/>
+        <rect x="260" y="402" width="190" height="14" rx="7" fill="#ffffff"/>
+        <rect x="310" y="426" width="140" height="10" rx="5" fill="#6d84a0"/>
+        <rect x="64" y="402" width="160" height="66" rx="16" fill="#2a3b55"/>
+        <rect x="290" y="448" width="160" height="30" rx="15" fill="#22d3ee"/>
+        <path d="M352 463 l8 8 l16 -16" fill="none" stroke="#06141a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M110 440 l16 -16 l14 10 l22 -22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="big" aria-hidden="true">Z</div>
+      <p class="who" data-en="Eng. Ali Alzrighe&lt;small&gt;Content creator, web &amp;amp; app developer&lt;/small&gt;">م. علي الزريقي<small>صانع محتوى ومطوّر مواقع وتطبيقات</small></p>
+    </div>
+    <div class="txt">
+      <h2 data-en="About">عني</h2>
+      <p data-en="I started on social media, talking with people and learning what grabs their attention and what makes them scroll away. That is where my passion for building digital products began.">بدأت من السوشيال ميديا، أتكلم مع الناس وأفهم شنو يشدّهم وشنو يخليهم يمشون. ومن هنا جاء شغفي ببناء المنتجات الرقمية.</p>
+      <p data-en="Today I bring content and technology together, designing websites and apps that understand the user before the first line of code is written.">اليوم أستخدم خبرتي في المحتوى والتقنية سوا، وأصمم مواقع وتطبيقات تفهم المستخدم قبل ما يُكتب أول سطر كود.</p>
+      <p data-en="&lt;strong&gt;Z&lt;/strong&gt; is my independent space: where I share my ideas and experiences, and open the door for any entrepreneur who wants to start their project the right way."><strong>Z</strong> هو مساحتي المستقلة: أشارك فيها أفكاري وتجاربي، وأفتح الباب لأي رائد أعمال يبي يبدأ مشروعه صح.</p>
+      <div class="pill-row">
+        <span class="pill" data-en="Content creation">صناعة محتوى</span><span class="pill" data-en="UI design">تصميم واجهات</span><span class="pill" data-en="Web development">تطوير مواقع</span><span class="pill" data-en="Mobile apps">تطبيقات هاتف</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-en="Services">خدماتي</h2>
+      <p data-en="From idea to launch, with a product that fits your business and speaks your audience&#x27;s language.">من الفكرة للإطلاق، بمنتج يشبه مشروعك ويتكلم بلغة جمهورك.</p>
+    </div>
+    <div class="grid3">
+      <div class="col">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="28" height="22" rx="4"/><path d="M3 12h28"/><circle cx="8" cy="9" r=".6" fill="#fff"/><path d="M10 19l-3 3 3 3M24 19l3 3-3 3M19 17l-4 10"/></svg></div>
+        <h3 data-en="Websites that make a difference">مواقع تصنع الفرق</h3>
+        <p data-en="Modern, fast websites that look great on every screen. They showcase your brand and turn visitors into customers.">تصميم وتطوير مواقع عصرية، سريعة، ومتجاوبة مع كل الشاشات. تُبرز هوية مشروعك وتحوّل الزائر إلى عميل.</p>
+      </article>
+      <a class="btn hot col-btn" href="works.html#websites" data-en="See my website work">شاهد أعمالي في المواقع</a>
+      </div>
+      <div class="col">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="16" height="28" rx="4"/><path d="M15 27h4"/><path d="M13 13l3 3 5-6"/></svg></div>
+        <h3 data-en="Smart, practical apps">تطبيقات عملية وذكية</h3>
+        <p data-en="Smooth mobile apps with an excellent user experience that solve a real problem and help your business grow.">تطبيقات هاتف سلسة بتجربة مستخدم ممتازة، تحل مشكلة حقيقية وتساعد مشروعك يكبر.</p>
+      </article>
+      <a class="btn hot col-btn" href="works.html#apps" data-en="See my app work">شاهد أعمالي في التطبيقات</a>
+      </div>
+      <div class="col">
+      <article class="card star">
+        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h24L5 26h24"/></svg></div>
+        <h3 data-en="The difference">الميزة الفارقة</h3>
+        <p data-en="It&#x27;s not just code. I design with your audience in mind, because I live with them every day as a content creator.">مش مجرد كود. أصمم وأنا فاهم جمهورك، لأني أعيش معاه يومياً كصانع محتوى.</p>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band steps" id="steps">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-en="How we work together">كيف نشتغل مع بعض</h2>
+      <p data-en="Four clear steps, and you&#x27;re with me in every one of them.">أربع خطوات واضحة، وأنت معاي في كل وحدة فيهن.</p>
+    </div>
+    <ol>
+      <li><span class="num">١</span><div><h3 data-en="Discovery call">مكالمة تعارف</h3><p data-en="We get to know your idea and your goal.">نفهم فكرتك وهدفك.</p></div></li>
+      <li><span class="num">٢</span><div><h3 data-en="Plan &amp;amp; design">خطة وتصميم</h3><p data-en="A clear structure and a prototype you see before we build.">هيكلة واضحة ونموذج أولي تشوفه قبل البناء.</p></div></li>
+      <li><span class="num">٣</span><div><h3 data-en="Build &amp;amp; test">التطوير والاختبار</h3><p data-en="Fast development with regular reviews together.">بناء سريع مع مراجعات معاك.</p></div></li>
+      <li><span class="num">٤</span><div><h3 data-en="Launch &amp;amp; support">الإطلاق والدعم</h3><p data-en="We launch, track performance, and keep improving.">ننشر، ونتابع الأداء، ونطوّر.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band final" id="book">
+  <div class="zbg" aria-hidden="true">Z</div>
+  <div class="wrap">
+    <h2 data-en="Got an idea? Let&#x27;s turn it into a real product.">عندك فكرة؟ خلينا نحوّلها لمنتج حقيقي.</h2>
+    <p data-en="A free call to understand your project and set the first step.">مكالمة مجانية نفهم فيها مشروعك ونحدد أول خطوة.</p>
+    <div class="cta-row">
+      <a class="btn hot" href="https://wa.me/218925096107" target="_blank" rel="noopener" id="bookLink" data-en="Book your free call now">احجز مكالمتك المجانية الآن</a>
+    </div>
+    <p class="note" style="opacity:.9;font-size:17px"><a href="tel:+218925096107" dir="ltr">+218 92 509 6107</a> · <span data-en="Call or WhatsApp">اتصال أو واتساب</span></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><i>Z</i><span data-en="Eng. Ali Alzrighe">م. علي الزريقي</span></a>
+    <div class="soc" aria-label="حسابات التواصل">
+      <a href="https://www.instagram.com/ali.alzrighe/" target="_blank" rel="noopener" data-en="Instagram">إنستغرام</a><a href="https://www.tiktok.com/@alialzrighe1" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a><a href="https://www.linkedin.com/in/ali-alzrighe-5a1806139" target="_blank" rel="noopener" data-en="LinkedIn">لينكدإن</a><a href="https://wa.me/218925096107" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a><a href="tel:+218925096107" dir="ltr">+218 92 509 6107</a>
+    </div>
+    <small>© <span id="yr">2026</span><span data-en=" Z. All rights reserved."> Z. كل الحقوق محفوظة.</span></small>
+  </div>
+</footer>
+
+<script>
+{
+  const T={ar:{title:'Z | م. علي الزريقي',btn:'EN',lbl:'Switch to English'},en:{title:'Z | Eng. Ali Alzrighe',btn:'ع',lbl:'التبديل للعربية'}};
+  const els=[...document.querySelectorAll('[data-en]')];
+  els.forEach(e=>{e.dataset.ar=e.innerHTML});
+  const lb=document.getElementById('lang');
+  function setLang(l){
+    const r=document.documentElement;
+    r.lang=l; r.dir=l==='en'?'ltr':'rtl';
+    els.forEach(e=>{e.innerHTML=l==='en'?e.dataset.en:e.dataset.ar});
+    document.title=T[l].title; lb.textContent=T[l].btn; lb.setAttribute('aria-label',T[l].lbl);
+    try{localStorage.setItem('z-lang',l)}catch(_){}
+  }
+  let saved='ar'; try{saved=localStorage.getItem('z-lang')||'ar'}catch(_){}
+  if(saved==='en') setLang('en');
+  lb.addEventListener('click',()=>setLang(document.documentElement.lang==='en'?'ar':'en'));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const s = document.querySelector('.art svg'); if (s && s.pauseAnimations) s.pauseAnimations();
+  }
+}
+</script>
+</body>
+</html>

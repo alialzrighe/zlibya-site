@@ -175,6 +175,7 @@ footer small{font-size:14px;opacity:.75}
 @media(max-width:960px){.apps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.app{flex-direction:column;text-align:center}}
 /* works page */
+#websites .shot{border-radius:18px}
 .shots .shot+.shot{margin-top:40px}
 .shot{display:block;width:auto;max-width:min(300px,42vw);height:auto;max-height:620px;filter:drop-shadow(0 24px 30px rgba(20,30,50,.35))}
 .wk-hero{padding-bottom:clamp(40px,5vw,72px)}
@@ -262,10 +263,23 @@ footer small{font-size:14px;opacity:.75}
   </div>
 </section>
 <section class="band" id="websites" style="background:var(--soft)">
-  <div class="wrap" style="text-align:center;max-width:760px">
-    <h2 data-en="Websites I built">مواقع بنيتها</h2>
-    <p data-en="Samples of my website work are being added here soon." style="color:var(--mute);margin-top:14px;font-size:18px">نماذج من أعمالي في المواقع تنضاف هني قريباً.</p>
-    <a class="btn hot" href="index.html#book" data-en="Want a website like this?" style="margin-top:26px">تبي موقع مثله؟</a>
+  <div class="wrap">
+    <h2 data-en="Websites I built" style="text-align:center">مواقع بنيتها</h2>
+    <article class="wapp">
+      <div class="winfo">
+        <h3 data-en="Dr. Jumaa Al-Zrighe" style="font-size:clamp(24px,3vw,34px)">الدكتور جمعة الزريقي</h3>
+        <p data-en="A personal website for a Libyan legal scholar: biography, books, research, and news." style="color:var(--mute);margin-top:12px">موقع شخصي لعالم قانون ليبي يعرض سيرته الذاتية ومؤلفاته وبحوثه وأخباره.</p>
+      </div>
+      <div class="shots"><img class="shot" src="images/jumaa-site.png" alt="الصفحة الرئيسية لموقع الدكتور جمعة الزريقي" loading="lazy" style="width:100%;max-width:640px"></div>
+    </article>
+    <article class="wapp">
+      <div class="winfo">
+        <h3 data-en="Dr. Jumaa Al-Zrighe Center for Books, Documents and Manuscripts" style="font-size:clamp(24px,3vw,34px)">مركز الدكتور جمعة الزريقي للكتب والوثائق والمخطوطات</h3>
+        <p data-en="A website for an endowed cultural center in Tripoli: its services, the circulating endowment book project, and its news and activities." style="color:var(--mute);margin-top:12px">موقع لمركز ثقافي وقفي في طرابلس، يعرض خدماته ومشروع الكتاب الوقفي المتداول وأخباره وأنشطته.</p>
+      </div>
+      <div class="shots"><img class="shot" src="images/jumaa-center.png" alt="الصفحة الرئيسية لموقع مركز الدكتور جمعة الزريقي" loading="lazy" style="width:100%;max-width:640px"></div>
+    </article>
+    <div style="text-align:center"><a class="btn hot" href="index.html#book" data-en="Want a website like this?" style="margin-top:26px">تبي موقع مثله؟</a></div>
   </div>
 </section>
 

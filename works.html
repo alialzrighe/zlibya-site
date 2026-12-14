@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>if(location.hash==='#websites')location.replace('websites.html')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أعمالي | Z</title>
 <meta name="claude:search" content="صفحة موقع شخصي ثنائية اللغة (عربي وإنجليزي) باسم Z لصانع محتوى ومطوّر مواقع وتطبيقات، موجّهة لرواد الأعمال. فيها واجهة كبيرة بلون فحمي داكن وسيان لامع بخلفية مخططات ورسمة حرف Z تربط منشور سوشيال بنافذة موقع، وأقسام عني والخدمات وخطوات العمل ودعوة لحجز مكالمة. تشبه صفحة هبوط أو بورتفوليو لمستقل.">
@@ -176,6 +177,7 @@ footer small{font-size:14px;opacity:.75}
 @media(max-width:600px){.app{flex-direction:column;text-align:center}}
 /* works page */
 #websites .shot{border-radius:18px}
+.shot[src$="gym-gate.png"],.shot[src$="souq-home.png"]{border-radius:13% / 6%}
 .shots .shot+.shot{margin-top:40px}
 .shot{display:block;width:auto;max-width:min(300px,42vw);height:auto;max-height:620px;filter:drop-shadow(0 24px 30px rgba(20,30,50,.35))}
 .wk-hero{padding-bottom:clamp(40px,5vw,72px)}
@@ -240,6 +242,10 @@ footer small{font-size:14px;opacity:.75}
     <span class="tag" data-en="Portfolio">أعمالي</span>
     <h1 data-en="Apps I designed and built." style="font-size:clamp(34px,5vw,56px)">تطبيقات صممتها وبنيتها.</h1>
     <p class="lead" data-en="A look at screens from two apps in my work.">نظرة على شاشات من تطبيقين من أعمالي.</p>
+    <div class="cta-row">
+      <a class="btn hot" href="works.html" aria-current="page" data-en="Apps">التطبيقات</a>
+      <a class="btn ghost" href="websites.html" data-en="Websites">المواقع</a>
+    </div>
   </div>
 </header>
 <section class="band" id="apps">
@@ -260,26 +266,6 @@ footer small{font-size:14px;opacity:.75}
       </div>
       <div class="shots"><img class="shot" src="images/gym-login.png" alt="شاشة تسجيل الدخول في تطبيق داينميك جيم" width="439" height="852" loading="lazy"><img class="shot" src="images/gym-gate.png" alt="شاشة الدخول السريع بالبوابة في تطبيق داينميك جيم" width="378" height="800" loading="lazy"></div>
     </article>
-  </div>
-</section>
-<section class="band" id="websites" style="background:var(--soft)">
-  <div class="wrap">
-    <h2 data-en="Websites I built" style="text-align:center">مواقع بنيتها</h2>
-    <article class="wapp">
-      <div class="winfo">
-        <h3 data-en="Dr. Jumaa Al-Zrighe" style="font-size:clamp(24px,3vw,34px)">الدكتور جمعة الزريقي</h3>
-        <p data-en="A personal website for a Libyan legal scholar: biography, books, research, and news." style="color:var(--mute);margin-top:12px">موقع شخصي لعالم قانون ليبي يعرض سيرته الذاتية ومؤلفاته وبحوثه وأخباره.</p>
-      </div>
-      <div class="shots"><img class="shot" src="images/jumaa-site.png" alt="الصفحة الرئيسية لموقع الدكتور جمعة الزريقي" loading="lazy" style="width:100%;max-width:640px"></div>
-    </article>
-    <article class="wapp">
-      <div class="winfo">
-        <h3 data-en="Dr. Jumaa Al-Zrighe Center for Books, Documents and Manuscripts" style="font-size:clamp(24px,3vw,34px)">مركز الدكتور جمعة الزريقي للكتب والوثائق والمخطوطات</h3>
-        <p data-en="A website for an endowed cultural center in Tripoli: its services, the circulating endowment book project, and its news and activities." style="color:var(--mute);margin-top:12px">موقع لمركز ثقافي وقفي في طرابلس، يعرض خدماته ومشروع الكتاب الوقفي المتداول وأخباره وأنشطته.</p>
-      </div>
-      <div class="shots"><img class="shot" src="images/jumaa-center.png" alt="الصفحة الرئيسية لموقع مركز الدكتور جمعة الزريقي" loading="lazy" style="width:100%;max-width:640px"></div>
-    </article>
-    <div style="text-align:center"><a class="btn hot" href="index.html#book" data-en="Want a website like this?" style="margin-top:26px">تبي موقع مثله؟</a></div>
   </div>
 </section>
 

@@ -1,0 +1,8 @@
+{
+  // Cloudflare Worker that serves zlibya.ly as a static site from this repo
+  "name": "zlibya",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}

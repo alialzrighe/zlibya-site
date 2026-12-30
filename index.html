@@ -147,23 +147,17 @@ footer small{font-size:14px;opacity:.75}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{display:none}.btn,.card{transition:none}}
 </style>
+<link rel="stylesheet" href="assets/modern.css">
 </head>
 <body>
-
 <nav aria-label="القائمة الرئيسية">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Z الرئيسية"><i>Z</i><span data-en="Eng. Ali Alzrighe">م. علي الزريقي</span></a>
-    <div class="links">
-      <a href="#about" data-en="About">عني</a>
-      <a href="#services" data-en="Services">خدماتي</a>
-      <a href="works.html" data-en="Work">أعمالي</a>
-      <a href="#steps" data-en="How we work">كيف نشتغل</a>
-    </div>
+    <a class="logo" href="index.html" aria-label="Z الرئيسية"><i>Z</i><span data-en="Eng. Ali Alzrighe">م. علي الزريقي</span></a>
+    <div class="links"><a href="about.html" data-en="About">من أنا</a><a href="services.html" data-en="Services">خدماتي</a><a href="process.html" data-en="How we work">كيف نشتغل</a><a href="works.html" data-en="Work">أعمالي</a><a href="contact.html" data-en="Contact">تواصل</a></div>
     <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
-    <a class="btn hot" href="#book" data-en="Book a call">احجز مكالمة</a>
+    <a class="btn hot" href="contact.html" data-en="Book a call">احجز مكالمة</a>
   </div>
 </nav>
-
 <header class="hero band" id="top">
   <div class="wrap">
     <div>
@@ -171,167 +165,71 @@ footer small{font-size:14px;opacity:.75}
       <h1 data-en="I create content… and build products that turn your followers into customers.">أصنع المحتوى… وأبني المنتجات اللي تحوّل متابعينك لعملاء.</h1>
       <p class="lead" data-en="I&#x27;m Eng. Ali Alzrighe, a content creator and web &amp;amp; app developer. At Z, I combine a deep understanding of audiences with solid technical craft to give your business a digital presence that&#x27;s fast, clear, and sells.">أنا م. علي الزريقي، صانع محتوى ومطوّر مواقع وتطبيقات. في Z أجمع بين فهم الجمهور وإتقان التقنية، عشان أبني لمشروعك حضور رقمي سريع، واضح، ويبيع.</p>
       <div class="cta-row">
-        <a class="btn hot" href="#book" data-en="Book a quick call">احجز مكالمة سريعة</a>
-        <a class="btn ghost" href="#services" data-en="See my services">شاهد خدماتي</a>
+        <a class="btn hot" href="contact.html" data-en="Book a quick call">احجز مكالمة سريعة</a>
+        <a class="btn ghost" href="services.html" data-en="See my services">شاهد خدماتي</a>
       </div>
     </div>
 
-    <div class="art" aria-hidden="true">
-      <svg viewBox="0 0 520 520">
-        <defs>
-          <linearGradient id="gDiag" x1="1" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
-            <stop offset="1" stop-color="#cfe0ee"/>
-          </linearGradient>
-          <linearGradient id="gCard" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef3f8"/>
-          </linearGradient>
-          <path id="rail" d="M410 172 L110 352"/>
-        </defs>
-
-        <!-- diagonal: processing the idea -->
-        <polygon points="388,176 476,176 150,372 62,372" fill="#162235" transform="translate(10,14)"/>
-        <polygon points="388,160 476,160 150,370 62,370" fill="url(#gDiag)"/>
-        <polyline points="476,160 150,370" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
-
-        <g class="flow">
-          <circle r="8" fill="#2a3b55"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion><animate attributeName="fill" values="#2a3b55;#2a3b55;#22d3ee" dur="3.2s" repeatCount="indefinite"/></circle>
-          <circle r="8" fill="#2a3b55"><animateMotion dur="3.2s" begin="1.07s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion><animate attributeName="fill" values="#2a3b55;#2a3b55;#22d3ee" dur="3.2s" begin="1.07s" repeatCount="indefinite"/></circle>
-          <circle r="8" fill="#2a3b55"><animateMotion dur="3.2s" begin="2.13s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion><animate attributeName="fill" values="#2a3b55;#2a3b55;#22d3ee" dur="3.2s" begin="2.13s" repeatCount="indefinite"/></circle>
-        </g>
-
-        <g transform="translate(356,212)" fill="none" stroke="#2a3b55">
-          <g><circle r="17" stroke-width="9" stroke-dasharray="7 6.35"/><circle r="12" stroke-width="7"/>
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></g>
-        </g>
-        <g transform="translate(176,322)" fill="none" stroke="#0e9db3">
-          <g><circle r="17" stroke-width="9" stroke-dasharray="7 6.35"/><circle r="12" stroke-width="7"/>
-            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="7s" repeatCount="indefinite"/></g>
-        </g>
-
-        <g transform="rotate(-32.8 269 267)"><rect x="191" y="247" width="156" height="40" rx="20" fill="#2a3b55" stroke="#22d3ee" stroke-width="2"/>
-        <text x="269" y="273" text-anchor="middle" font-family="Rubik" font-weight="700" font-size="16" fill="#fff" data-en="2 · Processing">٢ · معالجة الفكرة</text></g>
-
-        <!-- top bar: the client's idea, still a sketch -->
-        <rect x="44" y="40" width="440" height="136" rx="26" fill="#162235" transform="translate(10,14)"/>
-        <rect x="44" y="40" width="440" height="136" rx="26" fill="url(#gCard)"/>
-        <rect x="60" y="56" width="408" height="104" rx="16" fill="none" stroke="#94a7bd" stroke-width="2" stroke-dasharray="7 7"/>
-        <circle cx="432" cy="108" r="24" fill="#2a3b55"/>
-        <text x="432" y="117" text-anchor="middle" font-family="Rubik" font-weight="800" font-size="24" fill="#fff" data-en="1">١</text>
-        <text x="288" y="102" text-anchor="middle" font-family="Rubik" font-weight="800" font-size="30" fill="#06141a" data-en="Client's idea">فكرة العميل</text>
-        <text x="288" y="134" text-anchor="middle" font-family="Rubik" font-size="17" fill="#4a5a6e" data-en="Just a sketch">مجرد خاطرة</text>
-        <!-- light bulb -->
-        <g transform="translate(116,102)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M-12 14 C-30 2 -26 -30 0 -30 C26 -30 30 2 12 14 L10 24 L-10 24 Z" fill="#22d3ee" fill-opacity=".25" stroke="#0e9db3" stroke-width="4"/>
-          <path d="M-8 33 L8 33" stroke="#2a3b55" stroke-width="5"/>
-          <g stroke="#0e9db3" stroke-width="3.5">
-            <path d="M0 -40 L0 -48 M-32 -30 L-38 -36 M32 -30 L38 -36 M-40 -4 L-48 -4 M40 -4 L48 -4"/>
-            <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
-          </g>
-        </g>
-
-        <!-- bottom bar: finished professional product -->
-        <rect x="36" y="344" width="440" height="150" rx="26" fill="#162235" transform="translate(10,14)"/>
-        <rect x="36" y="344" width="440" height="150" rx="26" fill="#06141a"/>
-        <rect x="36" y="344" width="440" height="150" rx="26" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
-        <rect x="56" y="366" width="112" height="106" rx="12" fill="#1c2736"/>
-        <path d="M56 378 q0 -12 12 -12 h88 q12 0 12 12 v10 h-112 Z" fill="#22d3ee"/>
-        <circle cx="68" cy="377" r="3.5" fill="#06141a"/><circle cx="80" cy="377" r="3.5" fill="#06141a"/><circle cx="92" cy="377" r="3.5" fill="#06141a"/>
-        <rect x="66" y="398" width="92" height="30" rx="6" fill="#2a3b55"/>
-        <rect x="66" y="436" width="43" height="26" rx="6" fill="#2a3b55"/><rect x="115" y="436" width="43" height="26" rx="6" fill="#2a3b55"/>
-        <circle cx="436" cy="394" r="24" fill="#22d3ee"/>
-        <text x="436" y="403" text-anchor="middle" font-family="Rubik" font-weight="800" font-size="24" fill="#06141a" data-en="3">٣</text>
-        <text x="288" y="402" text-anchor="middle" font-family="Rubik" font-weight="800" font-size="25" fill="#fff" data-en="Pro product">منتج احترافي</text>
-        <rect x="208" y="432" width="180" height="38" rx="19" fill="#22d3ee"/>
-        <text x="308" y="457" text-anchor="middle" font-family="Rubik" font-weight="700" font-size="17" fill="#06141a" data-en="Launched">جاهز ومنشور</text>
-        <path d="M222 451 l7 7 l14 -14" fill="none" stroke="#06141a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+    <div class="flow3" aria-label="من خاطرة لمنتج منشور">
+      <div class="fhead"><small data-en="HOW IT WORKS">كيف نشتغل</small><b data-en="From a thought to a live product">من خاطرة لمنتج منشور</b></div>
+      <div class="fstep">
+        <div class="fico"><svg viewBox="0 0 34 34"><path d="M13 24c0-3-4-5-4-10a8 8 0 0 1 16 0c0 5-4 7-4 10z"/><path d="M14 28h6"/><path d="M17 2v2M5 6l1.5 1.5M29 6l-1.5 1.5"/></svg></div>
+        <div><h3 data-en="Client's idea">فكرة العميل</h3><p data-en="Just a thought">مجرد خاطرة</p></div>
+        <span class="fnum" data-en="01">٠١</span>
+      </div>
+      <div class="fconn" aria-hidden="true"></div>
+      <div class="fstep">
+        <div class="fico"><svg viewBox="0 0 34 34"><circle cx="14" cy="19" r="4"/><path d="M14 9.5v3M14 25.5v3M4.5 19h3M20.5 19h3M7.3 12.3l2.1 2.1M18.6 23.6l2.1 2.1M7.3 25.7l2.1-2.1M18.6 14.4l2.1-2.1"/><circle cx="26" cy="8" r="2.5"/><path d="M26 2.5v1.5M26 12v1.5M20.5 8H22M30 8h1.5"/></svg></div>
+        <div><h3 data-en="Idea processing">معالجة الفكرة</h3><p data-en="Plan · Design · Build">تخطيط · تصميم · بناء</p></div>
+        <span class="fnum" data-en="02">٠٢</span>
+      </div>
+      <div class="fconn" aria-hidden="true"></div>
+      <div class="fstep hi">
+        <div class="fico"><svg viewBox="0 0 34 34"><rect x="3" y="6" width="28" height="22" rx="4"/><path d="M3 12h28"/><path d="M12 20l3.5 3.5L23 16"/></svg></div>
+        <div><h3 data-en="Professional product">منتج احترافي</h3><span class="live"><svg viewBox="0 0 18 18"><path d="M4 9.5l3 3 7-7"/></svg><span data-en="Live &amp;amp; published">جاهز ومنشور</span></span></div>
+        <span class="fnum" data-en="03">٠٣</span>
+      </div>
     </div>
   </div>
 </header>
-
-<section class="band about" id="about">
+<section class="band teasers">
   <div class="wrap">
-    <div>
-      <div class="big" aria-hidden="true">Z</div>
-      <p class="who" data-en="Eng. Ali Alzrighe&lt;small&gt;Content creator, web &amp;amp; app developer&lt;/small&gt;">م. علي الزريقي<small>صانع محتوى ومطوّر مواقع وتطبيقات</small></p>
-    </div>
-    <div class="txt">
-      <h2 data-en="About">عني</h2>
-      <p data-en="I started on social media, talking with people and learning what grabs their attention and what makes them scroll away. That is where my passion for building digital products began.">بدأت من السوشيال ميديا، أتكلم مع الناس وأفهم شنو يشدّهم وشنو يخليهم يمشون. ومن هنا جاء شغفي ببناء المنتجات الرقمية.</p>
-      <p data-en="Today I bring content and technology together, designing websites and apps that understand the user before the first line of code is written.">اليوم أستخدم خبرتي في المحتوى والتقنية سوا، وأصمم مواقع وتطبيقات تفهم المستخدم قبل ما يُكتب أول سطر كود.</p>
-      <p data-en="&lt;strong&gt;Z&lt;/strong&gt; is my independent space: where I share my ideas and experiences, and open the door for any entrepreneur who wants to start their project the right way."><strong>Z</strong> هو مساحتي المستقلة: أشارك فيها أفكاري وتجاربي، وأفتح الباب لأي رائد أعمال يبي يبدأ مشروعه صح.</p>
-      <div class="pill-row">
-        <span class="pill" data-en="Content creation">صناعة محتوى</span><span class="pill" data-en="UI design">تصميم واجهات</span><span class="pill" data-en="Web development">تطوير مواقع</span><span class="pill" data-en="Mobile apps">تطبيقات هاتف</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band services" id="services">
-  <div class="wrap">
-    <div class="head">
-      <h2 data-en="Services">خدماتي</h2>
-      <p data-en="From idea to launch, with a product that fits your business and speaks your audience&#x27;s language.">من الفكرة للإطلاق، بمنتج يشبه مشروعك ويتكلم بلغة جمهورك.</p>
-    </div>
     <div class="grid3">
-      <div class="col">
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="28" height="22" rx="4"/><path d="M3 12h28"/><circle cx="8" cy="9" r=".6" fill="#fff"/><path d="M10 19l-3 3 3 3M24 19l3 3-3 3M19 17l-4 10"/></svg></div>
-        <h3 data-en="Websites that make a difference">مواقع تصنع الفرق</h3>
-        <p data-en="Modern, fast websites that look great on every screen. They showcase your brand and turn visitors into customers.">تصميم وتطوير مواقع عصرية، سريعة، ومتجاوبة مع كل الشاشات. تُبرز هوية مشروعك وتحوّل الزائر إلى عميل.</p>
-      </article>
-      <a class="btn hot col-btn" href="websites.html" data-en="See my website work">شاهد أعمالي في المواقع</a>
-      </div>
-      <div class="col">
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="16" height="28" rx="4"/><path d="M15 27h4"/><path d="M13 13l3 3 5-6"/></svg></div>
-        <h3 data-en="Smart, practical apps">تطبيقات عملية وذكية</h3>
-        <p data-en="Smooth mobile apps with an excellent user experience that solve a real problem and help your business grow.">تطبيقات هاتف سلسة بتجربة مستخدم ممتازة، تحل مشكلة حقيقية وتساعد مشروعك يكبر.</p>
-      </article>
-      <a class="btn hot col-btn" href="works.html#apps" data-en="See my app work">شاهد أعمالي في التطبيقات</a>
-      </div>
-      <div class="col">
-      <article class="card star">
-        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h24L5 26h24"/></svg></div>
-        <h3 data-en="The difference">الميزة الفارقة</h3>
-        <p data-en="It&#x27;s not just code. I design with your audience in mind, because I live with them every day as a content creator.">مش مجرد كود. أصمم وأنا فاهم جمهورك، لأني أعيش معاه يومياً كصانع محتوى.</p>
-      </article>
-      </div>
+      <a class="card teaser" href="about.html">
+        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="12" r="6"/><path d="M6 30c1.5-6 6-9 11-9s9.5 3 11 9"/></svg></div>
+        <h3 data-en="About me">من أنا</h3>
+        <p data-en="A content creator and developer who understands your audience before the first line of code.">صانع محتوى ومطوّر، أفهم جمهورك قبل ما يُكتب أول سطر كود.</p>
+        <span class="more"><span data-en="More about me">اعرفني أكثر</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg></span>
+      </a>
+      <a class="card teaser" href="services.html">
+        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="28" height="22" rx="4"/><path d="M3 12h28"/><path d="M10 19l-3 3 3 3M24 19l3 3-3 3"/></svg></div>
+        <h3 data-en="Services">خدماتي</h3>
+        <p data-en="Modern, fast websites and apps that turn visitors into customers.">مواقع وتطبيقات عصرية وسريعة، تحوّل الزائر إلى عميل.</p>
+        <span class="more"><span data-en="See services">شوف الخدمات</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg></span>
+      </a>
+      <a class="card teaser star" href="works.html">
+        <div class="ico"><svg viewBox="0 0 34 34" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="26" height="19" rx="4"/><path d="M12 9V6h10v3"/><path d="M4 17h26"/></svg></div>
+        <h3 data-en="My work">أعمالي</h3>
+        <p data-en="Apps and websites I designed and built, ready for you to see and try.">تطبيقات ومواقع صممتها وبنيتها، تقدر تشوفها وتجربها.</p>
+        <span class="more"><span data-en="See my work">شوف أعمالي</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
-
-<section class="band steps" id="steps">
-  <div class="wrap">
-    <div class="head">
-      <h2 data-en="How we work together">كيف نشتغل مع بعض</h2>
-      <p data-en="Four clear steps, and you&#x27;re with me in every one of them.">أربع خطوات واضحة، وأنت معاي في كل وحدة فيهن.</p>
-    </div>
-    <ol>
-      <li><span class="num">١</span><div><h3 data-en="Discovery call">مكالمة تعارف</h3><p data-en="We get to know your idea and your goal.">نفهم فكرتك وهدفك.</p></div></li>
-      <li><span class="num">٢</span><div><h3 data-en="Plan &amp;amp; design">خطة وتصميم</h3><p data-en="A clear structure and a prototype you see before we build.">هيكلة واضحة ونموذج أولي تشوفه قبل البناء.</p></div></li>
-      <li><span class="num">٣</span><div><h3 data-en="Build &amp;amp; test">التطوير والاختبار</h3><p data-en="Fast development with regular reviews together.">بناء سريع مع مراجعات معاك.</p></div></li>
-      <li><span class="num">٤</span><div><h3 data-en="Launch &amp;amp; support">الإطلاق والدعم</h3><p data-en="We launch, track performance, and keep improving.">ننشر، ونتابع الأداء، ونطوّر.</p></div></li>
-    </ol>
-  </div>
-</section>
-
 <section class="band final" id="book">
-  <div class="zbg" aria-hidden="true">Z</div>
   <div class="wrap">
     <h2 data-en="Got an idea? Let&#x27;s turn it into a real product.">عندك فكرة؟ خلينا نحوّلها لمنتج حقيقي.</h2>
     <p data-en="A free call to understand your project and set the first step.">مكالمة مجانية نفهم فيها مشروعك ونحدد أول خطوة.</p>
     <div class="cta-row">
-      <a class="btn hot" href="https://wa.me/218925096107" target="_blank" rel="noopener" id="bookLink" data-en="Book your free call now">احجز مكالمتك المجانية الآن</a>
+      <a class="btn hot" href="https://wa.me/218925096107" target="_blank" rel="noopener" data-en="Book your free call now">احجز مكالمتك المجانية الآن</a>
+      <a class="btn ghost" href="contact.html" data-en="All the ways to reach me">كل طرق التواصل</a>
     </div>
-    <p class="note" style="opacity:.9;font-size:17px"><a href="tel:+218925096107" dir="ltr">+218 92 509 6107</a> · <span data-en="Call or WhatsApp">اتصال أو واتساب</span></p>
   </div>
 </section>
-
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top"><i>Z</i><span data-en="Eng. Ali Alzrighe">م. علي الزريقي</span></a>
+    <a class="logo" href="index.html"><i>Z</i><span data-en="Eng. Ali Alzrighe">م. علي الزريقي</span></a>
+    <div class="soc fpages" aria-label="صفحات الموقع"><a href="index.html" data-en="Home">الرئيسية</a><a href="about.html" data-en="About">من أنا</a><a href="services.html" data-en="Services">خدماتي</a><a href="process.html" data-en="How we work">كيف نشتغل</a><a href="works.html" data-en="Work">أعمالي</a><a href="contact.html" data-en="Contact">تواصل</a><a href="websites.html" data-en="Websites">المواقع</a></div>
     <div class="soc" aria-label="حسابات التواصل">
       <a href="https://www.instagram.com/ali.alzrighe/" target="_blank" rel="noopener" data-en="Instagram">إنستغرام</a><a href="https://www.tiktok.com/@alialzrighe1" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a><a href="https://www.linkedin.com/in/ali-alzrighe-5a1806139" target="_blank" rel="noopener" data-en="LinkedIn">لينكدإن</a><a href="https://wa.me/218925096107" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a><a href="tel:+218925096107" dir="ltr">+218 92 509 6107</a>
     </div>

@@ -157,3 +157,18 @@ footer .fpages a{font-size:15px}
 .cgrid .ccard{grid-column:span 2}
 .cgrid .ccard:nth-child(-n+2){grid-column:span 3}
 @media(max-width:960px){.cgrid{grid-template-columns:minmax(0,1fr)}.cgrid .ccard,.cgrid .ccard:nth-child(-n+2){grid-column:auto}}
+
+/* process orbit: three spheres circling the Z, arrows travel clockwise between them */
+.o3{display:block;width:100%;height:auto}
+.flow3.solo{margin-inline:auto}
+.flow3.solo .fhead{display:none}
+.o3 g{transform-origin:0 0}
+.o3-orbit{animation:o3spin 48s linear infinite}
+.o3-up{animation:o3spin 48s linear infinite reverse}
+.o3-gear{animation:o3spin 8s linear infinite}
+.o3-run{animation:o3run 6s linear infinite}
+.o3-arrows{animation:o3hop 2.8s ease-in-out infinite}
+:root[lang=en] .o3-lbl{font-size:19px}
+@keyframes o3spin{to{transform:rotate(360deg)}}
+@keyframes o3run{to{stroke-dashoffset:-100}}
+@keyframes o3hop{to{transform:rotate(120deg)}}
